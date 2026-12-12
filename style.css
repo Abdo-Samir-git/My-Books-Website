@@ -95,7 +95,7 @@ nav{
 .mobile-menu{
     display: none;
     cursor: pointer;
-    padding: 0 1rem ;
+    padding-left: 1rem;
 }
 .hero{
     margin: 2rem 5rem;
@@ -444,13 +444,28 @@ cursor: pointer;
         padding: 1.2rem 0.5rem;
     }
     .rec-text h2{
-        font-size: 22px;
+        font-size: 25px;
     }
     .readers h2{
-        font-size: 22px;
+        font-size: 25px;
     }
     .footer-bottom{
         margin: 0;
+    }
+    .hero{
+        margin: 2rem;
+    }
+    .authors{
+        margin: 2rem;
+        margin-bottom: 5rem;
+    }
+    .recommend{
+        margin: 2rem;
+        margin-bottom: 5rem;
+    }
+    .read{
+        margin: 2rem;
+        margin-bottom: 5rem;
     }
 }
 
