@@ -438,5 +438,8 @@ cursor: pointer;
     .search{
         max-width: 100px;
     }
+    header{
+        padding: 1.2rem 0.5rem;
+    }
 }
 
