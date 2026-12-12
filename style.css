@@ -216,6 +216,7 @@ nav{
     color: #a67c52;
     gap: 0.4rem;
     transition: all 0.3s ease;
+    padding: 0 1rem;
 }
 .see-all:hover{
     transform: translateX(4px);
@@ -440,6 +441,15 @@ cursor: pointer;
     }
     header{
         padding: 1.2rem 0.5rem;
+    }
+    .rec-text h2{
+        font-size: 22px;
+    }
+    .readers h2{
+        font-size: 22px;
+    }
+    .footer-bottom{
+        margin: 0;
     }
 }
 
