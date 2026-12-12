@@ -467,5 +467,8 @@ cursor: pointer;
         margin: 2rem;
         margin-bottom: 5rem;
     }
+    .hero-text h1{
+        font-size: 3.5rem;
+    }
 }
 
