@@ -95,6 +95,7 @@ nav{
 .mobile-menu{
     display: none;
     cursor: pointer;
+    padding: 0 1rem ;
 }
 .hero{
     margin: 2rem 5rem;
